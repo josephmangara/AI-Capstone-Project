@@ -17,7 +17,7 @@
 ### Running the Server
 - Open the project in VS code or your preferred IDE.
 - Run this cmd in your terminal:
-- $ dart run server.dart
+- $ dart run app.dart
 - Then open a browser and go to:
 - http://localhost:8080/hello
 
